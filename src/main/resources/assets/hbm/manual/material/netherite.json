@@ -1,0 +1,13 @@
+{
+	"name": "Netherite",
+	"icon": ["hbm:item.ingot_netherite", 1, 0],
+	"trigger": [["hbm:item.ingot_netherite"]],
+	"title": {
+		"en_US": "Netherite",
+		"ru_RU": "Незерит",
+	},
+	"content": {
+		"en_US": "Greate Netherite.",
+		"ru_RU": "Великолепный незерит.",
+	}
+}
